@@ -1,0 +1,31 @@
+{
+  "tenant_id": "health-sys-01",
+  "subject_id": "synth-patient-001",
+  "policy_version": "conflict-rules-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "assertions": [
+    {
+      "id": "A1",
+      "predicate": "allergy:penicillin",
+      "value": "anaphylaxis",
+      "experiencer": "patient",
+      "negated": false,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "AllergyIntolerance/alg-1@v2",
+      "excerpt": "Penicillin allergy: hives and throat tightness (verified 2026)."
+    },
+    {
+      "id": "A2",
+      "predicate": "allergy:penicillin",
+      "value": "no_known_drug_allergy",
+      "experiencer": "patient",
+      "negated": true,
+      "start": "2026-06-01",
+      "end": "2026-12-31",
+      "source": "DocumentReference/note-9@v1",
+      "excerpt": "Medication reconciliation note: NKDA, tolerated amoxicillin."
+    }
+  ]
+}

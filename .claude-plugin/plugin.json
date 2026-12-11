@@ -1,0 +1,12 @@
+{
+  "name": "chart-says-what",
+  "version": "0.1.0",
+  "description": "Chart Says What?: Two notes. Three stories. One reviewable explanation.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/charttruth"
+  ]
+}

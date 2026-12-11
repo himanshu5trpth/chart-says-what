@@ -1,0 +1,17 @@
+{
+  "name": "chart-says-what-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "chart-says-what",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/chart-says-what"
+      },
+      "description": "Chart Says What?: Two notes. Three stories. One reviewable explanation.",
+      "version": "0.1.0"
+    }
+  ]
+}

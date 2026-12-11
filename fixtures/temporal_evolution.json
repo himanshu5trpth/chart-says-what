@@ -1,0 +1,42 @@
+{
+  "tenant_id": "health-sys-01",
+  "subject_id": "synth-patient-002",
+  "policy_version": "conflict-rules-v1",
+  "feed_current": true,
+  "scope_complete": false,
+  "assertions": [
+    {
+      "id": "E1",
+      "predicate": "condition:gestational_htn",
+      "value": "active",
+      "experiencer": "patient",
+      "negated": false,
+      "start": "2025-01-01",
+      "end": "2025-04-01",
+      "source": "Condition/c-10@v1",
+      "excerpt": "Active gestational hypertension during third trimester."
+    },
+    {
+      "id": "E2",
+      "predicate": "condition:gestational_htn",
+      "value": "resolved",
+      "experiencer": "patient",
+      "negated": false,
+      "start": "2025-06-01",
+      "end": "2026-12-31",
+      "source": "Condition/c-10@v2",
+      "excerpt": "Postpartum BP normal; gestational hypertension resolved."
+    },
+    {
+      "id": "E3",
+      "predicate": "condition:diabetes_t2",
+      "value": "positive",
+      "experiencer": "family_mother",
+      "negated": false,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "FamilyMemberHistory/f-1@v1",
+      "excerpt": "Mother has type 2 diabetes."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chart-says-what"
+version = "0.1.0"
+description = "Chart Says What?: Two notes. Three stories. One reviewable explanation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Himanshu Tripathi"}]
+dependencies = []
+
+[project.optional-dependencies]
+server = ["fastapi>=0.115", "uvicorn>=0.30", "pydantic>=2.9", "httpx>=0.27", "rdflib>=7.0", "pyshacl>=0.26"]
+
+[project.scripts]
+charttruth = "skills.charttruth.scripts.charttruth:main"
